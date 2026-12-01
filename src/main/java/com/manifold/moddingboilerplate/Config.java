@@ -1,4 +1,4 @@
-package com.manifold.tutorialmod;
+package com.manifold.moddingboilerplate;
 
 import java.util.List;
 

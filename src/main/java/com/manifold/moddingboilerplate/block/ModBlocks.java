@@ -1,7 +1,7 @@
-package com.manifold.tutorialmod.block;
+package com.manifold.moddingboilerplate.block;
 
-import com.manifold.tutorialmod.TutorialMod;
-import com.manifold.tutorialmod.item.ModItems;
+import com.manifold.moddingboilerplate.ModdingBoilerplate;
+import com.manifold.moddingboilerplate.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -15,11 +15,7 @@ import org.jetbrains.annotations.NotNull;
 import java.util.function.Supplier;
 
 public class ModBlocks {
-    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(TutorialMod.MODID);
-
-
-    public static final DeferredBlock<Block> BISMUTH_BLOCK = registerBlock("bismuth_block", () -> new Block(BlockBehaviour.Properties.of()
-            .strength(4f).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(ModdingBoilerplate.MODID);
 
 
     private static <T extends Block> @NotNull DeferredBlock<T> registerBlock(String name, Supplier<T> block){
